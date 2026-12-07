@@ -4,7 +4,7 @@
 		"annotations": [],
 		"type": "AzureKeyVault",
 		"typeProperties": {
-			"baseUrl": "https://caresync-keyvault-danish.vault.azure.net/"
+			"baseUrl": "https://kv-caresync-dec.vault.azure.net/"
 		}
 	}
 }
