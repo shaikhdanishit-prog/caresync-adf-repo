@@ -4,7 +4,7 @@
 		"annotations": [],
 		"type": "AzureBlobFS",
 		"typeProperties": {
-			"url": "https://caresyncprojectadls001.dfs.core.windows.net/"
+			"url": "https://caresyncprojectadls.dfs.core.windows.net/"
 		}
 	}
 }
