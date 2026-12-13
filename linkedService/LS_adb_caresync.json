@@ -1,0 +1,19 @@
+{
+	"name": "LS_adb_caresync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405619846241601.1.azuredatabricks.net",
+			"accessToken": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "LS_AzureKeyVault",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "adb-token-caresync"
+			},
+			"existingClusterId": "1212-160630-x41xtmme"
+		}
+	}
+}
